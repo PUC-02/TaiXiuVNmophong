@@ -1,0 +1,4 @@
+/* Basic dark styling */
+html,body,#root { height:100%; }
+body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#050505; color:#fff; }
+button { cursor:pointer; }
